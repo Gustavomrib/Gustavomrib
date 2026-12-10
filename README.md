@@ -1,88 +1,86 @@
 <!-- BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0A0E0D,50:2D8C6E,100:D4A857&amp;height=220&amp;section=header&amp;text=Gustavo%20Marques&amp;fontSize=50&amp;fontColor=ffffff&amp;animation=fadeIn&amp;desc=Full%20Stack%20com%20Node.js%20em%20forma%C3%A7%C3%A3o&amp;descAlignY=72&amp;descSize=20" width="100%" alt="Gustavo Marques — Full Stack com Node.js em formação" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E0D,50:2D8C6E,100:D4A857&height=220&section=header&text=Gustavo%20Marques&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=AI%20Development%20Intern%20%C2%B7%20Python%20%2B%20React&descAlignY=72&descSize=20" width="100%" alt="Gustavo Marques — AI Development Intern, Python + React" />
 </p>
 
-<!-- APRESENTAÇÃO ANIMADA -->
+<!-- TYPING INTRO -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;pause=1600&amp;color=2D8C6E&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=50&amp;lines=Estudante%20de%20Engenharia%20de%20Software;Estagi%C3%A1rio%20na%20C%C3%A9lula%20de%20IA%20da%20Tecnored;Bolsista%20de%20Inicia%C3%A7%C3%A3o%20Cient%C3%ADfica%20na%20UFF;Foco%20em%20Full%20Stack%20com%20Node.js" alt="Estudante de Engenharia de Software, estagiário em IA e bolsista de iniciação científica na UFF" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1600&color=2D8C6E&center=true&vCenter=true&width=720&height=50&lines=AI%20Development%20Intern%20at%20Tecnored;Software%20Engineering%20Student;Undergraduate%20Researcher%20at%20UFF;Python%20%C2%B7%20FastAPI%20%C2%B7%20React%20%C2%B7%20TypeScript" alt="AI Development Intern at Tecnored, Software Engineering student and undergraduate researcher at UFF" />
 </p>
 
-<!-- CONTATO -->
+<!-- CONTACT -->
 <p align="center">
   <a href="https://gustavo-dev-iota.vercel.app/">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-2D8C6E?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Visitar meu portfólio" />
+    <img src="https://img.shields.io/badge/Portfolio-2D8C6E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/gustavomrib/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Meu perfil no LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="My LinkedIn profile" />
   </a>
   <a href="mailto:gustavomarques.dev@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-D4A857?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Enviar e-mail para Gustavo" />
+    <img src="https://img.shields.io/badge/Email-D4A857?style=for-the-badge&logo=gmail&logoColor=white" alt="Send me an email" />
   </a>
 </p>
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 About me
 
-Sou **Gustavo Marques Lopes Ribeiro**, estudante de **Engenharia de Software na UBM**, atualmente no **6º período**.
+I'm **Gustavo Marques**, an **AI Development Intern at Tecnored** and a **Software Engineering student at UBM** (graduating in 2027). I build internal tools end to end, from the API to the screen to the deploy.
 
-Estou direcionando meus estudos para **desenvolvimento full stack com Node.js**, construindo minha base em programação e aplicações web.
+- 💼 **Tecnored, AI Development Team (since April 2026):** I ship features and fixes for an internal CRM and own its versioning, I'm building the legal team's task portal on my own (~70% done), and I automated the company's monthly KPI reports.
+- 🔬 **Undergraduate research scholarship at UFF** (Universidade Federal Fluminense) on a full-stack development project, currently in the study and preparation phase.
+- 🎯 **Looking for:** remote junior roles in backend or full-stack development, including international teams.
+- 📍 Barra Mansa, RJ, Brazil (UTC-3).
 
-- 💼 **Estagiário na Célula de Inteligência Artificial da Tecnored**, com atuação em iniciativas internas de IA aplicada e automação de processos.
-- 🔬 **Bolsista de iniciação científica na UFF — Universidade Federal Fluminense, no Aterrado**, em projeto voltado ao desenvolvimento full stack. Atualmente na fase inicial de estudos e preparação técnica.
-- 🎯 **Objetivo profissional:** evoluir para uma oportunidade júnior de desenvolvimento full stack, em trabalho remoto no Brasil.
-- 📍 Rio de Janeiro, Brasil.
-
-Antes de ingressar em tecnologia, atuei por mais de dois anos em **logística**, com experiência em liderança de equipes, organização de processos e resolução de problemas sob pressão. Essa vivência contribuiu para desenvolver responsabilidade, comunicação e colaboração.
+Before tech, I spent 2+ years in **logistics**, leading teams and organizing processes under pressure. That's where I learned ownership and clear communication.
 
 ---
 
-## 🌱 Meu foco de estudos
-
-Estou desenvolvendo minhas habilidades nestas tecnologias por meio de estudos e projetos práticos:
+## 🛠️ What I work with
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,react&amp;perline=4&amp;theme=dark" alt="Tecnologias em estudo: JavaScript, TypeScript, Node.js e React" />
+  <img src="https://skillicons.dev/icons?i=py,fastapi,react,ts,js,nodejs,docker,githubactions,git&perline=9&theme=dark" alt="Python, FastAPI, React, TypeScript, JavaScript, Node.js, Docker, GitHub Actions and Git" />
 </p>
 
-| Área | O que estou buscando desenvolver |
+| Area | What I use day to day |
 | --- | --- |
-| Fundamentos | Lógica de programação, JavaScript e TypeScript |
-| Frontend | Interfaces com React e integração com APIs |
-| Backend | Aplicações e APIs com Node.js |
-| Dados | Modelagem e fundamentos de bancos de dados |
+| Backend | Python 3.12, FastAPI, pytest (85% minimum coverage), Azure AD login with MSAL |
+| Frontend | React 19, TypeScript, Vite, Vitest + Testing Library |
+| DevOps | Docker Compose, Nginx, GitHub Actions, semantic-release with Conventional Commits |
+| Automation | Node.js, Python and Excel to turn raw data into reports and PowerPoint decks |
+| AI | Claude Code and custom Claude skills, always with careful code review |
+| Studying | Java and Spring Boot |
 
-Meu objetivo é construir projetos que eu consiga **explicar, testar e melhorar**, registrando minha evolução por aqui.
+I only ship code I can **explain, test and improve**, and I log my progress here.
 
 ---
 
-## 🚀 Projeto publicado
+## 🧪 Study project
 
 ### 🔐 Auth App
 
-Aplicação de estudo com **Next.js, TypeScript e Firebase**, com autenticação via Google e formulário de cadastro com exportação em JSON.
+Study app built with **Next.js, TypeScript and Firebase**: Google sign-in and a sign-up form with JSON export.
 
 <p>
   <a href="https://github.com/Gustavomrib/LoginGoogle">
-    <img src="https://img.shields.io/badge/Ver_c%C3%B3digo-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver o código do Auth App" />
+    <img src="https://img.shields.io/badge/View_code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View the Auth App code" />
   </a>
   <a href="https://login-google-sooty.vercel.app/">
-    <img src="https://img.shields.io/badge/Acessar_demo-2D8C6E?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Acessar a demonstração do Auth App" />
+    <img src="https://img.shields.io/badge/Live_demo-2D8C6E?style=for-the-badge&logo=vercel&logoColor=white" alt="Open the Auth App demo" />
   </a>
 </p>
 
 ---
 
 <details>
-  <summary><strong>📊 Contribuições no GitHub</strong></summary>
+  <summary><strong>📊 GitHub contributions</strong></summary>
   <br />
   <p align="center">
     <a href="https://github.com/Gustavomrib?tab=overview">
       <img
         src="https://ghchart.rshah.org/2D8C6E/Gustavomrib"
         width="100%"
-        alt="Calendário de contribuições de Gustavomrib"
+        alt="Gustavomrib's contribution calendar"
       />
     </a>
   </p>
@@ -91,13 +89,13 @@ Aplicação de estudo com **Next.js, TypeScript e Firebase**, com autenticação
 <br />
 
 <p align="center">
-  <strong>Vamos conversar?</strong><br />
-  Tenho interesse em oportunidades júnior de desenvolvimento full stack com Node.js, em trabalho remoto no Brasil.<br /><br />
-  <a href="mailto:gustavomarques.dev@gmail.com">E-mail</a> ·
+  <strong>Let's talk!</strong><br />
+  I'm open to remote junior roles in backend or full-stack development.<br /><br />
+  <a href="mailto:gustavomarques.dev@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/gustavomrib/">LinkedIn</a> ·
-  <a href="https://gustavo-dev-iota.vercel.app/">Portfólio</a>
+  <a href="https://gustavo-dev-iota.vercel.app/">Portfolio</a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0A0E0D,50:2D8C6E,100:D4A857&amp;height=100&amp;section=footer" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E0D,50:2D8C6E,100:D4A857&height=100&section=footer" width="100%" alt="" />
 </p>
