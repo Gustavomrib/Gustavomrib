@@ -28,7 +28,7 @@
 I'm **Gustavo Marques**, an **AI Development Intern at Tecnored** and a **Software Engineering student at UBM** (graduating in 2027). I build internal tools end to end, from the API to the screen to the deploy.
 
 - 💼 **Tecnored, AI Development Team (since April 2026):** I ship features and fixes for an internal CRM and own its versioning, I'm building the legal team's task portal on my own (~70% done), and I automated the company's monthly KPI reports.
-- 🔬 **Undergraduate research scholarship at UFF** (Universidade Federal Fluminense) on a full-stack development project, currently in the study and preparation phase.
+- 🔬 **Undergraduate Research Scholar at UFF** (Universidade Federal Fluminense, Oct 2026 – Apr 2027) on a full-stack development project, currently in the study and preparation phase.
 - 🎯 **Looking for:** remote junior roles in backend or full-stack development, including international teams.
 - 📍 Barra Mansa, RJ, Brazil (UTC-3).
 
